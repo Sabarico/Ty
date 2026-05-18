@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.portfolio-container {
+    width: 100%;
+    max-width: 600px; 
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    
+    background: linear-gradient(
+        172deg,
+        #1d2d50 0%,    #1d2d50 12%,  
+        #ffb703 12%,   #ffb703 28%,   
+        #fb8500 28%,   #fb8500 64%,  
+        #666666 64%,   #666666 75%,   
+        #e0407e 75%,   #e0407e 100%   
+    );
+}
+
+.portfolio-text {
+    font-family: 'Fredoka', sans-serif;
+    font-size: clamp(3rem, 8vw, 5.5rem); 
+    color: #fbf3eb; 
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    
+    transform: rotate(-1.5deg);
+    user-select: none;
+}
